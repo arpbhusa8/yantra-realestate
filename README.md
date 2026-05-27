@@ -5,7 +5,8 @@ generous whitespace, brass-on-ink palette, restrained motion. Built for a luxury
 brokerage representing distinguished homes, with private exclusives, a members
 program, and an advisor-led conversion model.
 
-**Live preview:** <added after first deploy>
+**Live:** https://yantra-realestate.vercel.app
+**Repo:** https://github.com/arpbhusa8/yantra-realestate
 
 ---
 
